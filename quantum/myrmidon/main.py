@@ -3,8 +3,8 @@ from torch import nn
 from torch.utils.data import DataLoader, Subset
 from torchvision import datasets, transforms
 
-from model import MyModel
-from report import show_dashboard
+from .model import MyModel
+from .report import show_dashboard
 
 BATCH_SIZE = 512
 SUBSET_FRACTION = 0.1
